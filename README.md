@@ -21,10 +21,3 @@ I am an aspiring DevOps Engineer focused on building high-availability cloud inf
 ---
 
 ---
-
-## 📂 Featured Repositories
-
-* 🚀 **[90-Days-Of-DevOps](./90DaysOfDevOps)** – Daily task implementation, live cloud pipeline logs, and architecture proof-of-work tracking.
-* 🐳 **[github-actions-practice](./github-actions-practice)** – Live cloud-hosted automated pipelines utilizing marketplace workflows, context variables, and runner debugging.
-* 📜 **[shell-scripts](./shell-scripts)** – Production-ready system automation tools, scheduled backup scripts, and log parsing utilities.
-* 🐍 **[python-devops-scripts](./python-devops-scripts)** – System health monitors, custom API integrations, and directory/dictionary parsers.
